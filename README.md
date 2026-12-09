@@ -14,6 +14,8 @@ sempre com o lado de **defesa** (como corrigir).
 | [Blue](hackthebox-blue/) | HackTheBox (Machines) | smb · metasploit · MS17-010 (EternalBlue) |
 | [Cronos](hackthebox-cronos/) | HackTheBox (Machines) | dns · sqli · command-injection · cron |
 | [SolidState](hackthebox-solidstate/) | HackTheBox (Machines) | apache-james · pop3 · rbash-escape · cron |
+| [SpookyPass](hackthebox-spookypass/) | HackTheBox (Challenge) | reversing · strings |
+| [Brutus](hackthebox-brutus/) | HackTheBox (Sherlock) | dfir · auth.log · wtmp |
 
 As flags são **redigidas** de propósito (mostro o formato, não o valor).
 
