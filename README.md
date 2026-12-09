@@ -13,6 +13,7 @@ sempre com o lado de **defesa** (como corrigir).
 | [Lame](hackthebox-lame/) | HackTheBox (Machines) | smb · metasploit · CVE-2007-2447 |
 | [Blue](hackthebox-blue/) | HackTheBox (Machines) | smb · metasploit · MS17-010 (EternalBlue) |
 | [Cronos](hackthebox-cronos/) | HackTheBox (Machines) | dns · sqli · command-injection · cron |
+| [SolidState](hackthebox-solidstate/) | HackTheBox (Machines) | apache-james · pop3 · rbash-escape · cron |
 
 As flags são **redigidas** de propósito (mostro o formato, não o valor).
 
