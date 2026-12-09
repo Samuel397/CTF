@@ -10,6 +10,7 @@ sempre com o lado de **defesa** (como corrigir).
 | [SQL Injection na cláusula WHERE](portswigger-sqli-where/) | PortSwigger | web · sqli |
 | [Meow](hackthebox-meow/) | HackTheBox (Starting Point) | telnet · default-creds |
 | [Fawn](hackthebox-fawn/) | HackTheBox (Starting Point) | ftp · anonymous |
+| [Lame](hackthebox-lame/) | HackTheBox (Machines) | smb · metasploit · CVE-2007-2447 |
 
 As flags são **redigidas** de propósito (mostro o formato, não o valor).
 

