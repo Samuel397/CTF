@@ -11,6 +11,7 @@ sempre com o lado de **defesa** (como corrigir).
 | [Meow](hackthebox-meow/) | HackTheBox (Starting Point) | telnet · default-creds |
 | [Fawn](hackthebox-fawn/) | HackTheBox (Starting Point) | ftp · anonymous |
 | [Lame](hackthebox-lame/) | HackTheBox (Machines) | smb · metasploit · CVE-2007-2447 |
+| [Blue](hackthebox-blue/) | HackTheBox (Machines) | smb · metasploit · MS17-010 (EternalBlue) |
 
 As flags são **redigidas** de propósito (mostro o formato, não o valor).
 
